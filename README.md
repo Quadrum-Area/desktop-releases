@@ -2,7 +2,7 @@
 
 Binarele aplicației Quadrum și `latest.json` pentru actualizarea automată. Sursa e în `Quadrum-Area/desktop` (privat).
 
-## Instalare (macOS, Apple Silicon)
+## Instalare (macOS)
 
 Deschide Terminal și rulează:
 
